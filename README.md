@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LangChain + Groq API Agent Project
 
 This project demonstrates a Python AI Agent using LangChain and the Groq API (running `llama3-70b-8192`). The agent uses a `ZERO_SHOT_REACT_DESCRIPTION` setup with two tools:
@@ -40,10 +41,48 @@ pip install -r requirements.txt
 Execute the main script to see the agent in action:
 ```bash
 python main.py
+=======
+# ANSH_AGENT 🤖
+
+AI-powered agent projects built using LangChain, Groq, Gemini, and Python.
+
+## 🚀 Features
+
+* AI Email Generator
+* LinkedIn Post Generator
+* Cricket Commentary Generator
+* Prompt Engineering with LangChain
+* Groq & Gemini LLM Integration
+* Environment Variable Security with `.env`
+
+---
+
+# 🛠️ Tech Stack
+
+* Python
+* LangChain
+* Groq API
+* Google Gemini API
+* dotenv
+
+---
+
+# 📂 Project Structure
+
+```bash
+ANSH_AGENT/
+│
+├── cricket.py
+├── emailwithtogehter.py
+├── linkdin.py
+├── .gitignore
+└── README.md
+>>>>>>> 572d6fe059e8a3c2c661c49adc8f22598c6550b2
 ```
 
 ---
 
+<<<<<<< HEAD
 ## Sample Terminal Output
 ```
 Initializing Groq LLM...
@@ -86,3 +125,80 @@ Final Answer: The user details for user ID 42 are: Name - Alice Smith, Role - Ad
 
 --------------------------------------------------
 ```
+=======
+# ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Anshshah26/ANSH_AGENT.git
+```
+
+Move into the project folder:
+
+```bash
+cd ANSH_AGENT
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# 🔑 Environment Variables
+
+Create a `.env` file:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+GOOGLE_API_KEY=your_google_api_key
+```
+
+---
+
+# ▶️ Run The Project
+
+## Cricket Commentary AI
+
+```bash
+python cricket.py
+```
+
+## LinkedIn Post Generator
+
+```bash
+python linkdin.py
+```
+
+## Email Generator
+
+```bash
+python emailwithtogehter.py
+```
+
+---
+
+# 📸 Sample Use Cases
+
+* Generate live cricket commentary
+* Create engaging LinkedIn posts
+* Generate professional emails
+* Learn LangChain prompt engineering
+
+---
+
+# 📌 Future Improvements
+
+* Streamlit UI
+* AI Agents with Tools
+* Multi-model support
+* Memory integration
+* Deployment support
+
+---
+
+# 👨‍💻 Author
+>>>>>>> 572d6fe059e8a3c2c661c49adc8f22598c6550b2
